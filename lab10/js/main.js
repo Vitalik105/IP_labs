@@ -1,4 +1,3 @@
-// Завдання 1: Шахова матриця
 let size = parseInt(prompt("Введіть n для матриці:"));
 
 for (let row = 1; row <= size; row++) {
@@ -9,7 +8,6 @@ for (let row = 1; row <= size; row++) {
     console.log(str);
 }
 
-// Завдання 2: Сума ряду через while
 let first = parseFloat(prompt("Введіть a:"));
 let ratio = parseFloat(prompt("Введіть r:"));
 let terms = parseInt(prompt("Введіть n:"));
@@ -28,7 +26,6 @@ while (i < terms) {
 console.log("Числовий ряд: " + seriesStr);
 console.log("Сума: " + total);
 
-// Завдання 3: Нескінченний калькулятор
 while (true) {
     let action = prompt("Операція (+, -, *, /, %) або end:");
     if (action === "end" || action === null) {

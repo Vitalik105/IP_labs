@@ -26,6 +26,8 @@ body {
 }
 
 .img {
+    margin: 0;
+
     img {
         width: 100%;
         height: 100%;
@@ -58,23 +60,36 @@ body {
 }
 
 .text {
+    margin: 0;
     color: $color-blue;
     font-size: 18px;
     font-weight: bold;
     padding: 15px 20px;
     background-color: $color-light-gray;
+
+    a {
+        color: inherit;
+        text-decoration: none;
+        transition: color 0.25s ease;
+
+        &:hover,
+        &:focus-visible {
+            color: #29b6f6;
+        }
+    }
 }
 
 .header {
+    display: table;
+    margin-right: auto;
+    margin-left: auto;
+    border-bottom: 2px solid $color-blue;
     text-align: center;
     font-size: 28px;
     color: $color-blue;
     font-weight: 350;
     margin-bottom: 20px;
 
-    a {
-        border-bottom: 2px solid $color-blue;
-    }
 }
 
 .hero {
@@ -90,6 +105,13 @@ body {
         color: $color-white;
         font-weight: 450;
         padding: 20px 0;
+        text-decoration: none;
+        transition: color 0.25s ease;
+
+        &:hover,
+        &:focus-visible {
+            color: #29b6f6;
+        }
     }
 
     .shadow {
