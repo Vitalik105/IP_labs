@@ -1,43 +1,44 @@
-console.log(v1);
-var v1 = 10;
+console.log(a); // undefined
+var a = 10;
 
-let v2 = 20;
+let b = 20;
 
-const v3 = 30;
+const c = 30;
 
-function scopeTask() {
+function testScope() {
     if (true) {
-        var a = 5;
-        let b = 10;
-        const c = 15;
+        var x = 5;
+        let y = 10;
+        const z = 15;
     }
-    console.log(a);
+    console.log(x); // 5
+
 }
-scopeTask();
+testScope();
 
-console.log(5 + "5");
-console.log("5" - 2);
-console.log(true + false);
-console.log(null + 1);
-console.log(undefined + 1);
-console.log(0 == false);
-console.log(0 === false);
+console.log(5 + "5"); // "55"
+console.log("5" - 2); // 3
+console.log(true + false); // 1
+console.log(null + 1); // 1
+console.log(undefined + 1); // NaN
+console.log(0 == false); // true
+console.log(0 === false); // false
 
-const personObj = {
+const person = {
     name: "John",
     age: 30
 };
-personObj.age = 31;
-personObj.city = "New York";
-console.log(personObj);
+person.age = 31;
+person.city = "New York";
+console.log(person);
 
-Object.freeze(personObj);
-personObj.city = "Kyiv";
-console.log(personObj);
+Object.freeze(person);
+person.age = 99;
+console.log(person);
+// person = { name: "Alice", age: 25 }; // TypeError
 
-function checkType(item) {
-    const res = typeof item;
-    return res;
+function checkType(value) {
+    return typeof value;
 }
 
 console.log(checkType(10));

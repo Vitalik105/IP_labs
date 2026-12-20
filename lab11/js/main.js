@@ -13,6 +13,9 @@ const sqrt = (num) => num ** 0.5;
 console.log("Sqrt(25):", sqrt(25));
 
 function geometricProgression(n, a, r) {
+    if (n === 0) {
+        return 0;
+    }
     if (n <= 1) {
         return a;
     }
@@ -27,8 +30,8 @@ const half = createDivider(5);
 console.log("Ділення на 5 (45):", half(45));
 
 function processSet(set, callback) {
-    set.forEach(function(item) {
-        callback(item);
+    set.forEach(element => {
+        callback(element);
     });
 }
 const dataSet = new Set(["a", "b", "c"]);
